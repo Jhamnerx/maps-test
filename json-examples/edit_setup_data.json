@@ -1,0 +1,1416 @@
+{
+  "item": {
+    "id": 10,
+    "active": 1,
+    "group_id": 3,
+    "manager_id": null,
+    "billing_plan_id": null,
+    "map_id": 53,
+    "devices_limit": 999999,
+    "email": "jhamnerx1x@gmail.com",
+    "phone_number": "961482121",
+    "subscription_expiration": "0000-00-00 00:00:00",
+    "loged_at": "2025-08-28 04:42:52",
+    "api_hash_expire": null,
+    "available_maps": ["53", "51", "54", "55", "2"],
+    "sms_gateway_app_date": "0000-00-00 00:00:00",
+    "sms_gateway_params": {
+      "request_method": "server",
+      "encoding": "0",
+      "authentication": "0",
+      "custom_headers": "",
+      "username": "Jhamnerx1x@gmail.com",
+      "password": "123456",
+      "auth_id": "",
+      "auth_token": "",
+      "senders_phone": ""
+    },
+    "ungrouped_open": {
+      "geofence_group": 1,
+      "device_group": 1,
+      "poi_group": 1,
+      "route_group": 1
+    },
+    "week_start_day": 1,
+    "top_toolbar_open": 1,
+    "map_controls": {
+      "m_objects": 1,
+      "m_geofences": 1,
+      "m_show_tails": 1,
+      "m_show_names": 1,
+      "m_poi": 1,
+      "m_routes": 1
+    },
+    "created_at": "2024-06-27 16:19:45",
+    "updated_at": "2025-08-28 04:42:52",
+    "unit_of_altitude": "mt",
+    "lang": "es",
+    "unit_of_distance": "km",
+    "unit_of_capacity": "gl",
+    "duration_format": "standart",
+    "timezone_id": 37,
+    "sms_gateway": 1,
+    "sms_gateway_url": "",
+    "settings": {
+      "listview": {
+        "columns": [
+          {
+            "field": "name",
+            "class": "device"
+          },
+          {
+            "field": "status",
+            "class": "device"
+          },
+          {
+            "field": "time",
+            "class": "device"
+          },
+          {
+            "field": "position",
+            "class": "device"
+          },
+          {
+            "field": "speed",
+            "class": "device"
+          },
+          {
+            "field": "plate_number",
+            "class": "device"
+          }
+        ],
+        "groupby": "protocol"
+      },
+      "widgets": {
+        "status": "1",
+        "list": ["device", "sensors", "services", "recent_events"],
+        "default": "0"
+      },
+      "dashboard": {
+        "enabled": "0",
+        "blocks": {
+          "device_activity": {
+            "enabled": "1"
+          },
+          "latest_events": {
+            "enabled": "1"
+          },
+          "device_status_counts": {
+            "enabled": "1"
+          },
+          "latest_tasks": {
+            "enabled": "1"
+          },
+          "device_distance": {
+            "enabled": "1"
+          },
+          "device_overview": {
+            "enabled": "1"
+          }
+        }
+      },
+      "appearance": {
+        "template_color": "light-black",
+        "login_page_text_color": "",
+        "login_page_background_color": "",
+        "login_page_panel_background_color": "",
+        "login_page_panel_transparency": "0",
+        "welcome_text": "BIENVENIDOS A TRACKER",
+        "bottom_text": "Nuestro equipo se encuentra 24/7 para atender sus consultas y problemas que pueden surgir en el camino",
+        "apple_store_link": "https://play.google.com/store/apps/details",
+        "google_play_link": "https://play.google.com/store/apps/details?id=com.talentus.usuariosandroid"
+      }
+    },
+    "login_periods": null,
+    "email_verified_at": "2024-06-27 16:19:45",
+    "services": {
+      "sutran": {
+        "active": 0,
+        "token": null,
+        "logs": 0
+      },
+      "osinergmin": {
+        "active": 0,
+        "token": null,
+        "logs": 0
+      },
+      "consatel": {
+        "active": 0,
+        "user": null,
+        "pass": null,
+        "logs": 0
+      },
+      "mininter": {
+        "logs": 0
+      },
+      "wisetrack": {
+        "active": 0,
+        "token": null,
+        "logs": 0,
+        "url": null
+      }
+    },
+    "client_id": 10,
+    "company_id": null,
+    "is_municipalidad": 0,
+    "token_muni": "",
+    "ubigeo_muni": "",
+    "only_one_session": 0,
+    "role_id": 3
+  },
+  "timezones": [
+    {
+      "id": 1,
+      "value": "UTC -14:00",
+      "title": "UTC -14:00"
+    },
+    {
+      "id": 2,
+      "value": "UTC -13:45",
+      "title": "UTC -13:45"
+    },
+    {
+      "id": 3,
+      "value": "UTC -13:30",
+      "title": "UTC -13:30"
+    },
+    {
+      "id": 4,
+      "value": "UTC -13:15",
+      "title": "UTC -13:15"
+    },
+    {
+      "id": 5,
+      "value": "UTC -13:00",
+      "title": "UTC -13:00"
+    },
+    {
+      "id": 6,
+      "value": "UTC -12:45",
+      "title": "UTC -12:45"
+    },
+    {
+      "id": 7,
+      "value": "UTC -12:30",
+      "title": "UTC -12:30"
+    },
+    {
+      "id": 8,
+      "value": "UTC -12:15",
+      "title": "UTC -12:15"
+    },
+    {
+      "id": 9,
+      "value": "UTC -12:00",
+      "title": "UTC -12:00"
+    },
+    {
+      "id": 10,
+      "value": "UTC -11:45",
+      "title": "UTC -11:45"
+    },
+    {
+      "id": 11,
+      "value": "UTC -11:30",
+      "title": "UTC -11:30"
+    },
+    {
+      "id": 12,
+      "value": "UTC -11:15",
+      "title": "UTC -11:15"
+    },
+    {
+      "id": 13,
+      "value": "UTC -11:00",
+      "title": "UTC -11:00"
+    },
+    {
+      "id": 14,
+      "value": "UTC -10:45",
+      "title": "UTC -10:45"
+    },
+    {
+      "id": 15,
+      "value": "UTC -10:30",
+      "title": "UTC -10:30"
+    },
+    {
+      "id": 16,
+      "value": "UTC -10:15",
+      "title": "UTC -10:15"
+    },
+    {
+      "id": 17,
+      "value": "UTC -10:00",
+      "title": "UTC -10:00"
+    },
+    {
+      "id": 18,
+      "value": "UTC -9:45",
+      "title": "UTC -9:45"
+    },
+    {
+      "id": 19,
+      "value": "UTC -9:30",
+      "title": "UTC -9:30"
+    },
+    {
+      "id": 20,
+      "value": "UTC -9:15",
+      "title": "UTC -9:15"
+    },
+    {
+      "id": 21,
+      "value": "UTC -9:00",
+      "title": "UTC -9:00"
+    },
+    {
+      "id": 22,
+      "value": "UTC -8:45",
+      "title": "UTC -8:45"
+    },
+    {
+      "id": 23,
+      "value": "UTC -8:30",
+      "title": "UTC -8:30"
+    },
+    {
+      "id": 24,
+      "value": "UTC -8:15",
+      "title": "UTC -8:15"
+    },
+    {
+      "id": 25,
+      "value": "UTC -8:00",
+      "title": "UTC -8:00"
+    },
+    {
+      "id": 26,
+      "value": "UTC -7:45",
+      "title": "UTC -7:45"
+    },
+    {
+      "id": 27,
+      "value": "UTC -7:30",
+      "title": "UTC -7:30"
+    },
+    {
+      "id": 28,
+      "value": "UTC -7:15",
+      "title": "UTC -7:15"
+    },
+    {
+      "id": 29,
+      "value": "UTC -7:00",
+      "title": "UTC -7:00"
+    },
+    {
+      "id": 30,
+      "value": "UTC -6:45",
+      "title": "UTC -6:45"
+    },
+    {
+      "id": 31,
+      "value": "UTC -6:30",
+      "title": "UTC -6:30"
+    },
+    {
+      "id": 32,
+      "value": "UTC -6:15",
+      "title": "UTC -6:15"
+    },
+    {
+      "id": 33,
+      "value": "UTC -6:00",
+      "title": "UTC -6:00"
+    },
+    {
+      "id": 34,
+      "value": "UTC -5:45",
+      "title": "UTC -5:45"
+    },
+    {
+      "id": 35,
+      "value": "UTC -5:30",
+      "title": "UTC -5:30"
+    },
+    {
+      "id": 36,
+      "value": "UTC -5:15",
+      "title": "UTC -5:15"
+    },
+    {
+      "id": 37,
+      "value": "UTC -5:00",
+      "title": "UTC -5:00"
+    },
+    {
+      "id": 38,
+      "value": "UTC -4:45",
+      "title": "UTC -4:45"
+    },
+    {
+      "id": 39,
+      "value": "UTC -4:30",
+      "title": "UTC -4:30"
+    },
+    {
+      "id": 40,
+      "value": "UTC -4:15",
+      "title": "UTC -4:15"
+    },
+    {
+      "id": 41,
+      "value": "UTC -4:00",
+      "title": "UTC -4:00"
+    },
+    {
+      "id": 42,
+      "value": "UTC -3:45",
+      "title": "UTC -3:45"
+    },
+    {
+      "id": 43,
+      "value": "UTC -3:30",
+      "title": "UTC -3:30"
+    },
+    {
+      "id": 44,
+      "value": "UTC -3:15",
+      "title": "UTC -3:15"
+    },
+    {
+      "id": 45,
+      "value": "UTC -3:00",
+      "title": "UTC -3:00"
+    },
+    {
+      "id": 46,
+      "value": "UTC -2:45",
+      "title": "UTC -2:45"
+    },
+    {
+      "id": 47,
+      "value": "UTC -2:30",
+      "title": "UTC -2:30"
+    },
+    {
+      "id": 48,
+      "value": "UTC -2:15",
+      "title": "UTC -2:15"
+    },
+    {
+      "id": 49,
+      "value": "UTC -2:00",
+      "title": "UTC -2:00"
+    },
+    {
+      "id": 50,
+      "value": "UTC -1:45",
+      "title": "UTC -1:45"
+    },
+    {
+      "id": 51,
+      "value": "UTC -1:30",
+      "title": "UTC -1:30"
+    },
+    {
+      "id": 52,
+      "value": "UTC -1:15",
+      "title": "UTC -1:15"
+    },
+    {
+      "id": 53,
+      "value": "UTC -1:00",
+      "title": "UTC -1:00"
+    },
+    {
+      "id": 54,
+      "value": "UTC -0:45",
+      "title": "UTC -0:45"
+    },
+    {
+      "id": 55,
+      "value": "UTC -0:30",
+      "title": "UTC -0:30"
+    },
+    {
+      "id": 56,
+      "value": "UTC -0:15",
+      "title": "UTC -0:15"
+    },
+    {
+      "id": 57,
+      "value": "UTC 00:00",
+      "title": "UTC 00:00"
+    },
+    {
+      "id": 58,
+      "value": "UTC +0:15",
+      "title": "UTC +0:15"
+    },
+    {
+      "id": 59,
+      "value": "UTC +0:30",
+      "title": "UTC +0:30"
+    },
+    {
+      "id": 60,
+      "value": "UTC +0:45",
+      "title": "UTC +0:45"
+    },
+    {
+      "id": 61,
+      "value": "UTC +1:00",
+      "title": "UTC +1:00"
+    },
+    {
+      "id": 62,
+      "value": "UTC +1:15",
+      "title": "UTC +1:15"
+    },
+    {
+      "id": 63,
+      "value": "UTC +1:30",
+      "title": "UTC +1:30"
+    },
+    {
+      "id": 64,
+      "value": "UTC +1:45",
+      "title": "UTC +1:45"
+    },
+    {
+      "id": 65,
+      "value": "UTC +2:00",
+      "title": "UTC +2:00"
+    },
+    {
+      "id": 66,
+      "value": "UTC +2:15",
+      "title": "UTC +2:15"
+    },
+    {
+      "id": 67,
+      "value": "UTC +2:30",
+      "title": "UTC +2:30"
+    },
+    {
+      "id": 68,
+      "value": "UTC +2:45",
+      "title": "UTC +2:45"
+    },
+    {
+      "id": 69,
+      "value": "UTC +3:00",
+      "title": "UTC +3:00"
+    },
+    {
+      "id": 70,
+      "value": "UTC +3:15",
+      "title": "UTC +3:15"
+    },
+    {
+      "id": 71,
+      "value": "UTC +3:30",
+      "title": "UTC +3:30"
+    },
+    {
+      "id": 72,
+      "value": "UTC +3:45",
+      "title": "UTC +3:45"
+    },
+    {
+      "id": 73,
+      "value": "UTC +4:00",
+      "title": "UTC +4:00"
+    },
+    {
+      "id": 74,
+      "value": "UTC +4:15",
+      "title": "UTC +4:15"
+    },
+    {
+      "id": 75,
+      "value": "UTC +4:30",
+      "title": "UTC +4:30"
+    },
+    {
+      "id": 76,
+      "value": "UTC +4:45",
+      "title": "UTC +4:45"
+    },
+    {
+      "id": 77,
+      "value": "UTC +5:00",
+      "title": "UTC +5:00"
+    },
+    {
+      "id": 78,
+      "value": "UTC +5:15",
+      "title": "UTC +5:15"
+    },
+    {
+      "id": 79,
+      "value": "UTC +5:30",
+      "title": "UTC +5:30"
+    },
+    {
+      "id": 80,
+      "value": "UTC +5:45",
+      "title": "UTC +5:45"
+    },
+    {
+      "id": 81,
+      "value": "UTC +6:00",
+      "title": "UTC +6:00"
+    },
+    {
+      "id": 82,
+      "value": "UTC +6:15",
+      "title": "UTC +6:15"
+    },
+    {
+      "id": 83,
+      "value": "UTC +6:30",
+      "title": "UTC +6:30"
+    },
+    {
+      "id": 84,
+      "value": "UTC +6:45",
+      "title": "UTC +6:45"
+    },
+    {
+      "id": 85,
+      "value": "UTC +7:00",
+      "title": "UTC +7:00"
+    },
+    {
+      "id": 86,
+      "value": "UTC +7:15",
+      "title": "UTC +7:15"
+    },
+    {
+      "id": 87,
+      "value": "UTC +7:30",
+      "title": "UTC +7:30"
+    },
+    {
+      "id": 88,
+      "value": "UTC +7:45",
+      "title": "UTC +7:45"
+    },
+    {
+      "id": 89,
+      "value": "UTC +8:00",
+      "title": "UTC +8:00"
+    },
+    {
+      "id": 90,
+      "value": "UTC +8:15",
+      "title": "UTC +8:15"
+    },
+    {
+      "id": 91,
+      "value": "UTC +8:30",
+      "title": "UTC +8:30"
+    },
+    {
+      "id": 92,
+      "value": "UTC +8:45",
+      "title": "UTC +8:45"
+    },
+    {
+      "id": 93,
+      "value": "UTC +9:00",
+      "title": "UTC +9:00"
+    },
+    {
+      "id": 94,
+      "value": "UTC +9:15",
+      "title": "UTC +9:15"
+    },
+    {
+      "id": 95,
+      "value": "UTC +9:30",
+      "title": "UTC +9:30"
+    },
+    {
+      "id": 96,
+      "value": "UTC +9:45",
+      "title": "UTC +9:45"
+    },
+    {
+      "id": 97,
+      "value": "UTC +10:00",
+      "title": "UTC +10:00"
+    },
+    {
+      "id": 98,
+      "value": "UTC +10:15",
+      "title": "UTC +10:15"
+    },
+    {
+      "id": 99,
+      "value": "UTC +10:30",
+      "title": "UTC +10:30"
+    },
+    {
+      "id": 100,
+      "value": "UTC +10:45",
+      "title": "UTC +10:45"
+    },
+    {
+      "id": 101,
+      "value": "UTC +11:00",
+      "title": "UTC +11:00"
+    },
+    {
+      "id": 102,
+      "value": "UTC +11:15",
+      "title": "UTC +11:15"
+    },
+    {
+      "id": 103,
+      "value": "UTC +11:30",
+      "title": "UTC +11:30"
+    },
+    {
+      "id": 104,
+      "value": "UTC +11:45",
+      "title": "UTC +11:45"
+    },
+    {
+      "id": 105,
+      "value": "UTC +12:00",
+      "title": "UTC +12:00"
+    },
+    {
+      "id": 106,
+      "value": "UTC +12:15",
+      "title": "UTC +12:15"
+    },
+    {
+      "id": 107,
+      "value": "UTC +12:30",
+      "title": "UTC +12:30"
+    },
+    {
+      "id": 108,
+      "value": "UTC +12:45",
+      "title": "UTC +12:45"
+    },
+    {
+      "id": 109,
+      "value": "UTC +13:00",
+      "title": "UTC +13:00"
+    },
+    {
+      "id": 110,
+      "value": "UTC +13:15",
+      "title": "UTC +13:15"
+    },
+    {
+      "id": 111,
+      "value": "UTC +13:30",
+      "title": "UTC +13:30"
+    },
+    {
+      "id": 112,
+      "value": "UTC +13:45",
+      "title": "UTC +13:45"
+    },
+    {
+      "id": 113,
+      "value": "UTC +14:00",
+      "title": "UTC +14:00"
+    }
+  ],
+  "units_of_distance": [
+    {
+      "id": "km",
+      "value": "Kilómetro",
+      "title": "Kilómetro"
+    },
+    {
+      "id": "mi",
+      "value": "Milla",
+      "title": "Milla"
+    },
+    {
+      "id": "nm",
+      "value": "Milla nautica",
+      "title": "Milla nautica"
+    }
+  ],
+  "units_of_capacity": [
+    {
+      "id": "lt",
+      "value": "Litro",
+      "title": "Litro"
+    },
+    {
+      "id": "gl",
+      "value": "Galón",
+      "title": "Galón"
+    }
+  ],
+  "units_of_altitude": [
+    {
+      "id": "mt",
+      "value": "Metro",
+      "title": "Metro"
+    },
+    {
+      "id": "ft",
+      "value": "Pie",
+      "title": "Pie"
+    }
+  ],
+  "groups": [
+    {
+      "id": 319,
+      "user_id": 10,
+      "title": "1",
+      "open": 1
+    },
+    {
+      "id": 320,
+      "user_id": 10,
+      "title": "2",
+      "open": 1
+    },
+    {
+      "id": 321,
+      "user_id": 10,
+      "title": "angel",
+      "open": 1
+    },
+    {
+      "id": 210,
+      "user_id": 10,
+      "title": "AUTO",
+      "open": 1
+    },
+    {
+      "id": 251,
+      "user_id": 10,
+      "title": "AUTO",
+      "open": 1
+    },
+    {
+      "id": 81,
+      "user_id": 10,
+      "title": "CAMIONETA",
+      "open": 1
+    },
+    {
+      "id": 318,
+      "user_id": 10,
+      "title": "PRUEBA",
+      "open": 1
+    }
+  ],
+  "sms_queue_count": 0,
+  "request_method_select": [
+    {
+      "id": "server",
+      "value": "Server gateway",
+      "title": "Server gateway"
+    },
+    {
+      "id": "get",
+      "value": "GET",
+      "title": "GET"
+    },
+    {
+      "id": "post",
+      "value": "POST",
+      "title": "POST"
+    },
+    {
+      "id": "app",
+      "value": "Gateway aplicación SMS",
+      "title": "Gateway aplicación SMS"
+    },
+    {
+      "id": "plivo",
+      "value": "Plivo",
+      "title": "Plivo"
+    }
+  ],
+  "encoding_select": [
+    {
+      "id": 0,
+      "value": "No",
+      "title": "No"
+    },
+    {
+      "id": "json",
+      "value": "JSON",
+      "title": "JSON"
+    }
+  ],
+  "authentication_select": [
+    {
+      "id": 0,
+      "value": "No",
+      "title": "No"
+    },
+    {
+      "id": 1,
+      "value": "Si",
+      "title": "Si"
+    }
+  ],
+  "dst_types": [
+    {
+      "id": "none",
+      "value": "Ninguna",
+      "title": "Ninguna"
+    },
+    {
+      "id": "exact",
+      "value": "Fecha exacta",
+      "title": "Fecha exacta"
+    },
+    {
+      "id": "automatic",
+      "value": "Automática",
+      "title": "Automática"
+    },
+    {
+      "id": "other",
+      "value": "Otra",
+      "title": "Otra"
+    }
+  ],
+  "user_dst": null,
+  "months": [
+    {
+      "id": "january",
+      "value": "Enero",
+      "title": "Enero"
+    },
+    {
+      "id": "february",
+      "value": "Febrero",
+      "title": "Febrero"
+    },
+    {
+      "id": "march",
+      "value": "Marzo",
+      "title": "Marzo"
+    },
+    {
+      "id": "april",
+      "value": "Abril",
+      "title": "Abril"
+    },
+    {
+      "id": "may",
+      "value": "Mayo",
+      "title": "Mayo"
+    },
+    {
+      "id": "june",
+      "value": "Junio",
+      "title": "Junio"
+    },
+    {
+      "id": "july",
+      "value": "Julio",
+      "title": "Julio"
+    },
+    {
+      "id": "august",
+      "value": "Agosto",
+      "title": "Agosto"
+    },
+    {
+      "id": "september",
+      "value": "Septiembre",
+      "title": "Septiembre"
+    },
+    {
+      "id": "october",
+      "value": "Octubre",
+      "title": "Octubre"
+    },
+    {
+      "id": "november",
+      "value": "Noviembre",
+      "title": "Noviembre"
+    },
+    {
+      "id": "december",
+      "value": "Diciembre",
+      "title": "Diciembre"
+    }
+  ],
+  "weekdays": [
+    {
+      "id": "monday",
+      "value": "Lunes",
+      "title": "Lunes"
+    },
+    {
+      "id": "tuesday",
+      "value": "Martes",
+      "title": "Martes"
+    },
+    {
+      "id": "wednesday",
+      "value": "Miércoles",
+      "title": "Miércoles"
+    },
+    {
+      "id": "thursday",
+      "value": "Jueves",
+      "title": "Jueves"
+    },
+    {
+      "id": "friday",
+      "value": "Viernes",
+      "title": "Viernes"
+    },
+    {
+      "id": "saturday",
+      "value": "Sábado",
+      "title": "Sábado"
+    },
+    {
+      "id": "sunday",
+      "value": "Domingo",
+      "title": "Domingo"
+    }
+  ],
+  "week_pos": [
+    {
+      "id": "first",
+      "value": "Primero",
+      "title": "Primero"
+    },
+    {
+      "id": "second",
+      "value": "Segundo",
+      "title": "Segundo"
+    },
+    {
+      "id": "third",
+      "value": "Tercero",
+      "title": "Tercero"
+    },
+    {
+      "id": "last",
+      "value": "Último",
+      "title": "Último"
+    }
+  ],
+  "dst_countries": [
+    {
+      "id": 1,
+      "value": "Akrotiri and Dhekelia(UK)",
+      "title": "Akrotiri and Dhekelia(UK)"
+    },
+    {
+      "id": 2,
+      "value": "Albania",
+      "title": "Albania"
+    },
+    {
+      "id": 3,
+      "value": "Andorra",
+      "title": "Andorra"
+    },
+    {
+      "id": 4,
+      "value": "Australia",
+      "title": "Australia"
+    },
+    {
+      "id": 5,
+      "value": "Austria",
+      "title": "Austria"
+    },
+    {
+      "id": 6,
+      "value": "Bahamas",
+      "title": "Bahamas"
+    },
+    {
+      "id": 7,
+      "value": "Belgium",
+      "title": "Belgium"
+    },
+    {
+      "id": 8,
+      "value": "Bermuda (UK)",
+      "title": "Bermuda (UK)"
+    },
+    {
+      "id": 9,
+      "value": "Bosnia and Herzegovina",
+      "title": "Bosnia and Herzegovina"
+    },
+    {
+      "id": 10,
+      "value": "Brazil",
+      "title": "Brazil"
+    },
+    {
+      "id": 11,
+      "value": "Bulgaria",
+      "title": "Bulgaria"
+    },
+    {
+      "id": 12,
+      "value": "Canada",
+      "title": "Canada"
+    },
+    {
+      "id": 13,
+      "value": "Chile",
+      "title": "Chile"
+    },
+    {
+      "id": 14,
+      "value": "Croatia",
+      "title": "Croatia"
+    },
+    {
+      "id": 15,
+      "value": "Cuba",
+      "title": "Cuba"
+    },
+    {
+      "id": 16,
+      "value": "Cyprus",
+      "title": "Cyprus"
+    },
+    {
+      "id": 17,
+      "value": "Czech Republic",
+      "title": "Czech Republic"
+    },
+    {
+      "id": 18,
+      "value": "Denmark",
+      "title": "Denmark"
+    },
+    {
+      "id": 19,
+      "value": "Egypt",
+      "title": "Egypt"
+    },
+    {
+      "id": 20,
+      "value": "Estonia",
+      "title": "Estonia"
+    },
+    {
+      "id": 21,
+      "value": "Faroe Islands (DK)",
+      "title": "Faroe Islands (DK)"
+    },
+    {
+      "id": 22,
+      "value": "Fiji",
+      "title": "Fiji"
+    },
+    {
+      "id": 23,
+      "value": "Finland",
+      "title": "Finland"
+    },
+    {
+      "id": 24,
+      "value": "France",
+      "title": "France"
+    },
+    {
+      "id": 25,
+      "value": "Germany",
+      "title": "Germany"
+    },
+    {
+      "id": 26,
+      "value": "Greece",
+      "title": "Greece"
+    },
+    {
+      "id": 27,
+      "value": "Greenland (DK)",
+      "title": "Greenland (DK)"
+    },
+    {
+      "id": 28,
+      "value": "Guernsey (UK)",
+      "title": "Guernsey (UK)"
+    },
+    {
+      "id": 29,
+      "value": "Holy See",
+      "title": "Holy See"
+    },
+    {
+      "id": 30,
+      "value": "Hungary",
+      "title": "Hungary"
+    },
+    {
+      "id": 31,
+      "value": "Iran",
+      "title": "Iran"
+    },
+    {
+      "id": 32,
+      "value": "Ireland",
+      "title": "Ireland"
+    },
+    {
+      "id": 33,
+      "value": "Isle of Man (UK)",
+      "title": "Isle of Man (UK)"
+    },
+    {
+      "id": 34,
+      "value": "Israel",
+      "title": "Israel"
+    },
+    {
+      "id": 35,
+      "value": "Italy",
+      "title": "Italy"
+    },
+    {
+      "id": 36,
+      "value": "Jersey (UK)",
+      "title": "Jersey (UK)"
+    },
+    {
+      "id": 37,
+      "value": "Jordan",
+      "title": "Jordan"
+    },
+    {
+      "id": 38,
+      "value": "Kosovo",
+      "title": "Kosovo"
+    },
+    {
+      "id": 39,
+      "value": "Latvia",
+      "title": "Latvia"
+    },
+    {
+      "id": 40,
+      "value": "Lebanon",
+      "title": "Lebanon"
+    },
+    {
+      "id": 41,
+      "value": "Liechtenstein",
+      "title": "Liechtenstein"
+    },
+    {
+      "id": 42,
+      "value": "Lithuania",
+      "title": "Lithuania"
+    },
+    {
+      "id": 43,
+      "value": "Luxembourg",
+      "title": "Luxembourg"
+    },
+    {
+      "id": 44,
+      "value": "Macedonia",
+      "title": "Macedonia"
+    },
+    {
+      "id": 45,
+      "value": "Malta",
+      "title": "Malta"
+    },
+    {
+      "id": 46,
+      "value": "Mexico",
+      "title": "Mexico"
+    },
+    {
+      "id": 47,
+      "value": "Moldova",
+      "title": "Moldova"
+    },
+    {
+      "id": 48,
+      "value": "Monaco",
+      "title": "Monaco"
+    },
+    {
+      "id": 49,
+      "value": "Mongolia",
+      "title": "Mongolia"
+    },
+    {
+      "id": 50,
+      "value": "Montenegro",
+      "title": "Montenegro"
+    },
+    {
+      "id": 51,
+      "value": "Morocco",
+      "title": "Morocco"
+    },
+    {
+      "id": 52,
+      "value": "Namibia",
+      "title": "Namibia"
+    },
+    {
+      "id": 53,
+      "value": "Netherlands",
+      "title": "Netherlands"
+    },
+    {
+      "id": 54,
+      "value": "New Zealand",
+      "title": "New Zealand"
+    },
+    {
+      "id": 55,
+      "value": "Norway",
+      "title": "Norway"
+    },
+    {
+      "id": 56,
+      "value": "Paraguay",
+      "title": "Paraguay"
+    },
+    {
+      "id": 57,
+      "value": "Poland",
+      "title": "Poland"
+    },
+    {
+      "id": 58,
+      "value": "Portugal",
+      "title": "Portugal"
+    },
+    {
+      "id": 59,
+      "value": "Romania",
+      "title": "Romania"
+    },
+    {
+      "id": 60,
+      "value": "Saint Pierre and Miquelon?(FR)",
+      "title": "Saint Pierre and Miquelon?(FR)"
+    },
+    {
+      "id": 61,
+      "value": "Samoa",
+      "title": "Samoa"
+    },
+    {
+      "id": 62,
+      "value": "San Marino",
+      "title": "San Marino"
+    },
+    {
+      "id": 63,
+      "value": "Serbia",
+      "title": "Serbia"
+    },
+    {
+      "id": 64,
+      "value": "Slovakia",
+      "title": "Slovakia"
+    },
+    {
+      "id": 65,
+      "value": "Slovenia",
+      "title": "Slovenia"
+    },
+    {
+      "id": 66,
+      "value": "Spain",
+      "title": "Spain"
+    },
+    {
+      "id": 67,
+      "value": "Sweden",
+      "title": "Sweden"
+    },
+    {
+      "id": 68,
+      "value": "Switzerland",
+      "title": "Switzerland"
+    },
+    {
+      "id": 69,
+      "value": "Syria",
+      "title": "Syria"
+    },
+    {
+      "id": 70,
+      "value": "Turkey",
+      "title": "Turkey"
+    },
+    {
+      "id": 71,
+      "value": "Ukraine",
+      "title": "Ukraine"
+    },
+    {
+      "id": 72,
+      "value": "United Kingdom",
+      "title": "United Kingdom"
+    },
+    {
+      "id": 73,
+      "value": "United States",
+      "title": "United States"
+    },
+    {
+      "id": 74,
+      "value": "Western Sahara",
+      "title": "Western Sahara"
+    }
+  ],
+  "week_start_days": [
+    {
+      "id": 1,
+      "value": "Lunes",
+      "title": "Lunes"
+    },
+    {
+      "id": 0,
+      "value": "Domingo",
+      "title": "Domingo"
+    },
+    {
+      "id": 6,
+      "value": "Sábado",
+      "title": "Sábado"
+    },
+    {
+      "id": 5,
+      "value": "Viernes",
+      "title": "Viernes"
+    }
+  ],
+  "client": {
+    "id": 10,
+    "first_name": "rolando",
+    "last_name": "",
+    "personal_code": "",
+    "birth_date": "",
+    "address": "",
+    "comment": "",
+    "created_at": "2024-06-27 16:19:45",
+    "updated_at": "2024-09-18 20:08:41"
+  },
+  "company": null,
+  "status": 1
+}

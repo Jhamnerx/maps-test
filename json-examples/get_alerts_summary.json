@@ -1,0 +1,110 @@
+{
+  "status": 1,
+  "items": [
+    {
+      "type": "overspeed",
+      "title": "Exceso de velocidad",
+      "count": 28
+    },
+    {
+      "type": "stop_duration",
+      "title": "Duración de estacionado",
+      "count": 0
+    },
+    {
+      "type": "time_duration",
+      "title": "Duración de tiempo",
+      "count": 0
+    },
+    {
+      "type": "offline_duration",
+      "title": "Duración fuera de línea",
+      "count": 0
+    },
+    {
+      "type": "move_duration",
+      "title": "Duración de movimiento",
+      "count": 0
+    },
+    {
+      "type": "ignition_duration",
+      "title": "Tiempo de Motor Encendido",
+      "count": 0
+    },
+    {
+      "type": "idle_duration",
+      "title": "La duración de inactividad",
+      "count": 0
+    },
+    {
+      "type": "ignition",
+      "title": "Encendido ON/OFF",
+      "count": 0
+    },
+    {
+      "type": "move_start",
+      "title": "Comienzo del movimiento",
+      "count": 0
+    },
+    {
+      "type": "driver",
+      "title": "Cambio de Conductor",
+      "count": 0
+    },
+    {
+      "type": "driver_unauthorized",
+      "title": "Autorización de cambio de conductor",
+      "count": 0
+    },
+    {
+      "type": "geofence_in",
+      "title": "Geocerca Entrada",
+      "count": 0
+    },
+    {
+      "type": "geofence_out",
+      "title": "Geocerca Salida",
+      "count": 0
+    },
+    {
+      "type": "geofence_inout",
+      "title": "Geocerca Entrada/Salida",
+      "count": 0
+    },
+    {
+      "type": "geofence_overspeed",
+      "title": "Exceso de velocidad en geocerca",
+      "count": 0
+    },
+    {
+      "type": "custom",
+      "title": "Eventos personalizados",
+      "count": 1800
+    },
+    {
+      "type": "sos",
+      "title": "SOS",
+      "count": 0
+    },
+    {
+      "type": "fuel_change",
+      "title": "Combustible (Relleno / Robo)",
+      "count": 0
+    },
+    {
+      "type": "distance",
+      "title": "Distancia",
+      "count": 0
+    },
+    {
+      "type": "poi_stop_duration",
+      "title": "PDI - Duración de la parada",
+      "count": 0
+    },
+    {
+      "type": "poi_idle_duration",
+      "title": "PDI - Duración inactiva",
+      "count": 0
+    }
+  ]
+}

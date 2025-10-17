@@ -1,0 +1,201 @@
+[
+  {
+    "type": "custom",
+    "title": "Comando Personalizado",
+    "attributes": [
+      {
+        "name": "data",
+        "html_name": "data",
+        "title": "Mensaje",
+        "type": "text",
+        "default": null,
+        "description": "Comando RAW (sólo se admiten los comandos de texto)<br><br>Puede utilizar estas variables:<br>[%IMEI%] - el IMEI del vehículo seleccionado",
+        "validation": "required",
+        "required": true
+      }
+    ]
+  },
+  {
+    "type": "serial",
+    "title": "Comando en serie",
+    "attributes": [
+      {
+        "name": "data",
+        "html_name": "data",
+        "title": "Mensaje",
+        "type": "text",
+        "default": null,
+        "description": "Comando RAW (sólo se admiten los comandos de texto)<br><br>Puede utilizar estas variables:<br>[%IMEI%] - el IMEI del vehículo seleccionado",
+        "validation": "required",
+        "required": true
+      }
+    ]
+  },
+  {
+    "type": "requestPhoto",
+    "title": "Solicitar Foto",
+    "attributes": [
+      {
+        "name": "index",
+        "html_name": "index",
+        "title": "index",
+        "type": "select",
+        "default": 1,
+        "description": "",
+        "validation": "required",
+        "required": true,
+        "options": [
+          {
+            "id": 1,
+            "title": "Frente"
+          },
+          {
+            "id": 2,
+            "title": "Trasero"
+          },
+          {
+            "id": 3,
+            "title": "Ambas cosas"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "requestVideo",
+    "title": "Solicitar vídeo",
+    "attributes": [
+      {
+        "name": "datetime",
+        "html_name": "datetime",
+        "title": "Fecha y hora",
+        "type": "datetime",
+        "default": "2025-10-06 22:54:58",
+        "description": "",
+        "validation": "required",
+        "required": true,
+        "format": ""
+      },
+      {
+        "name": "duration",
+        "html_name": "duration",
+        "title": "Duración",
+        "type": "integer",
+        "default": 5,
+        "description": "",
+        "validation": "required|max:30|numeric",
+        "required": true,
+        "max": 30
+      },
+      {
+        "name": "index",
+        "html_name": "index",
+        "title": "index",
+        "type": "select",
+        "default": 1,
+        "description": "",
+        "validation": "required",
+        "required": true,
+        "options": [
+          {
+            "id": 1,
+            "title": "Frente"
+          },
+          {
+            "id": 2,
+            "title": "Trasero"
+          },
+          {
+            "id": 3,
+            "title": "Ambas cosas"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "type": "template_4",
+    "title": "Apagar Motor(Plantilla GPRS)",
+    "connection": "gprs",
+    "attributes": [
+      {
+        "name": "data",
+        "html_name": "data",
+        "title": "Mensaje",
+        "type": "text",
+        "default": "setdigout 1",
+        "description": "Comando RAW (sólo se admiten los comandos de texto)<br><br>Puede utilizar estas variables:<br>[%IMEI%] - el IMEI del vehículo seleccionado",
+        "validation": "",
+        "required": false
+      }
+    ]
+  },
+  {
+    "type": "template_11",
+    "title": "Apertura Puertas/fmx920(Plantilla GPRS)",
+    "connection": "gprs",
+    "attributes": [
+      {
+        "name": "data",
+        "html_name": "data",
+        "title": "Mensaje",
+        "type": "text",
+        "default": "setdigout 1",
+        "description": "Comando RAW (sólo se admiten los comandos de texto)<br><br>Puede utilizar estas variables:<br>[%IMEI%] - el IMEI del vehículo seleccionado",
+        "validation": "",
+        "required": false
+      }
+    ]
+  },
+  {
+    "type": "template_12",
+    "title": "CierrePuertas/fmx920(Plantilla GPRS)",
+    "connection": "gprs",
+    "attributes": [
+      {
+        "name": "data",
+        "html_name": "data",
+        "title": "Mensaje",
+        "type": "text",
+        "default": "setdigout 0",
+        "description": "Comando RAW (sólo se admiten los comandos de texto)<br><br>Puede utilizar estas variables:<br>[%IMEI%] - el IMEI del vehículo seleccionado",
+        "validation": "",
+        "required": false
+      }
+    ]
+  },
+  {
+    "type": "template_3",
+    "title": "Conectar Fota(Plantilla GPRS)",
+    "connection": "gprs",
+    "attributes": [
+      {
+        "name": "data",
+        "html_name": "data",
+        "title": "Mensaje",
+        "type": "text",
+        "default": "web_connect",
+        "description": "Comando RAW (sólo se admiten los comandos de texto)<br><br>Puede utilizar estas variables:<br>[%IMEI%] - el IMEI del vehículo seleccionado",
+        "validation": "",
+        "required": false
+      }
+    ]
+  },
+  {
+    "type": "template_5",
+    "title": "Encender Motor(Plantilla GPRS)",
+    "connection": "gprs",
+    "attributes": [
+      {
+        "name": "data",
+        "html_name": "data",
+        "title": "Mensaje",
+        "type": "text",
+        "default": "setdigout 0",
+        "description": "Comando RAW (sólo se admiten los comandos de texto)<br><br>Puede utilizar estas variables:<br>[%IMEI%] - el IMEI del vehículo seleccionado",
+        "validation": "",
+        "required": false
+      }
+    ]
+  }
+]

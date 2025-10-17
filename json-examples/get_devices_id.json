@@ -1,0 +1,410 @@
+[
+  {
+    "id": 251,
+    "title": "AUTO",
+    "items": [
+      {
+        "id": 219,
+        "alarm": 0,
+        "name": "T6G-611",
+        "image": null,
+        "online": "online",
+        "time": "11-08-2025 19:02:51",
+        "timestamp": 1754956974,
+        "acktimestamp": 1751423247,
+        "lat": -8.09369,
+        "lng": -79.018545,
+        "course": 22,
+        "speed": 38,
+        "altitude": 65,
+        "icon_type": "rotating",
+        "icon_color": "green",
+        "icon_colors": {
+          "moving": "green",
+          "stopped": "gray",
+          "offline": "yellow",
+          "engine": "orange",
+          "disconnected": "white",
+          "excessive_speed": "red",
+          "blocked": "black"
+        },
+        "icon": {
+          "id": 127,
+          "user_id": null,
+          "type": "rotating",
+          "order": null,
+          "width": 17,
+          "height": 30,
+          "path": "images/device_icons/6538004d372f97.55287651.png",
+          "by_status": 0
+        },
+        "power": "-",
+        "address": "-",
+        "protocol": "teltonika",
+        "driver": "-",
+        "driver_data": {
+          "id": null,
+          "user_id": null,
+          "device_id": null,
+          "name": null,
+          "rfid": null,
+          "phone": null,
+          "email": null,
+          "description": null,
+          "created_at": null,
+          "updated_at": null
+        },
+        "sensors": [
+          {
+            "id": 1423,
+            "type": "battery",
+            "name": "Batería del GPS",
+            "show_in_popup": 0,
+            "value": "3.95 v",
+            "val": "3.948",
+            "scale_value": 1,
+            "tag_name": "battery"
+          },
+          {
+            "id": 1424,
+            "type": "battery",
+            "name": "Batería vehículo",
+            "show_in_popup": 0,
+            "value": "13.66 v",
+            "val": "13.662",
+            "scale_value": 1,
+            "tag_name": "power"
+          },
+          {
+            "id": 1425,
+            "type": "acc",
+            "name": "Bloqueo Motor",
+            "show_in_popup": 0,
+            "value": "Apagado",
+            "val": false,
+            "scale_value": null,
+            "tag_name": "out1"
+          },
+          {
+            "id": 1426,
+            "type": "engine",
+            "name": "Encendido",
+            "show_in_popup": 0,
+            "value": "Encendido",
+            "val": true,
+            "scale_value": null,
+            "tag_name": "ignition"
+          },
+          {
+            "id": 1427,
+            "type": "logical",
+            "name": "Movimiento",
+            "show_in_popup": 0,
+            "value": "Encendido",
+            "val": true,
+            "scale_value": null,
+            "tag_name": "motion"
+          },
+          {
+            "id": 1428,
+            "type": "satellites",
+            "name": "Satélites",
+            "show_in_popup": 0,
+            "value": "20",
+            "val": "20",
+            "scale_value": null,
+            "tag_name": "sat"
+          },
+          {
+            "id": 1429,
+            "type": "odometer",
+            "name": "Odometro Total",
+            "show_in_popup": 0,
+            "value": "234976 Km",
+            "val": "234976.005",
+            "scale_value": null,
+            "tag_name": "io16"
+          },
+          {
+            "id": 6643,
+            "type": "textual",
+            "name": "Operador GSM",
+            "show_in_popup": 0,
+            "value": "Claro",
+            "val": "71610",
+            "scale_value": null,
+            "tag_name": "operator"
+          },
+          {
+            "id": 6812,
+            "type": "fuel_consumption",
+            "name": "combustible",
+            "show_in_popup": 0,
+            "value": "0 G",
+            "val": "0",
+            "scale_value": null,
+            "tag_name": "combinedfuel"
+          },
+          {
+            "id": 6853,
+            "type": "counter",
+            "name": "Encimera",
+            "show_in_popup": 0,
+            "value": "5660",
+            "val": "5660",
+            "scale_value": null,
+            "tag_name": "event"
+          },
+          {
+            "id": 6854,
+            "type": "battery",
+            "name": "Nivel Bateria Gps:",
+            "show_in_popup": 0,
+            "value": "100 %",
+            "val": "100",
+            "scale_value": 5,
+            "tag_name": "io113"
+          },
+          {
+            "id": 6855,
+            "type": "load",
+            "name": "Bateria gps",
+            "show_in_popup": 0,
+            "value": "100 %",
+            "val": "100",
+            "scale_value": null,
+            "tag_name": "io113"
+          }
+        ],
+        "services": [
+          {
+            "id": 9,
+            "name": "Mantenimiento",
+            "value": "Odómetro vehículo vencido",
+            "expiring": true
+          },
+          {
+            "id": 13,
+            "name": "prueba  horas",
+            "value": "\"Sensor\" no fue encontrado.",
+            "expiring": true
+          },
+          {
+            "id": 14,
+            "name": "prueba dias",
+            "value": "Días Restante (11d.)",
+            "expiring": false
+          },
+          {
+            "id": 15,
+            "name": "odometro test",
+            "value": "Odómetro Restante (24Km)",
+            "expiring": true
+          },
+          {
+            "id": 56,
+            "name": "Cambio de Bujias",
+            "value": "Odómetro Restante (60739Km)",
+            "expiring": false
+          }
+        ],
+        "tail": [
+          {
+            "lat": "-8.08724",
+            "lng": "-79.016615"
+          },
+          {
+            "lat": "-8.0877183",
+            "lng": "-79.0156466"
+          },
+          {
+            "lat": "-8.0910783",
+            "lng": "-79.017375"
+          },
+          {
+            "lat": "-8.0922066",
+            "lng": "-79.0179466"
+          },
+          {
+            "lat": "-8.0938949",
+            "lng": "-79.0187483"
+          },
+          {
+            "lat": "-8.094925",
+            "lng": "-79.0191383"
+          },
+          {
+            "lat": "-8.0954983",
+            "lng": "-79.0193483"
+          },
+          {
+            "lat": "-8.0963033",
+            "lng": "-79.0196833"
+          },
+          {
+            "lat": "-8.0959916",
+            "lng": "-79.0193866"
+          },
+          {
+            "lat": "-8.0957083",
+            "lng": "-79.019325"
+          },
+          {
+            "lat": "-8.09369",
+            "lng": "-79.018545"
+          }
+        ],
+        "distance_unit_hour": "kph",
+        "unit_of_distance": "Km",
+        "unit_of_altitude": "m",
+        "unit_of_capacity": "Gal",
+        "stop_duration": "25s",
+        "stop_duration_sec": 25,
+        "moved_timestamp": 1754956971,
+        "engine_status": null,
+        "detect_engine": "gps",
+        "engine_hours": "gps",
+        "total_distance": 46297.95,
+        "inaccuracy": null,
+        "sim_expiration_date": null,
+        "device_data": {
+          "id": 219,
+          "user_id": 10,
+          "current_driver_id": null,
+          "timezone_id": null,
+          "traccar_device_id": 219,
+          "icon_id": 127,
+          "model_id": null,
+          "icon_colors": {
+            "moving": "green",
+            "stopped": "gray",
+            "offline": "yellow",
+            "engine": "orange",
+            "disconnected": "white",
+            "excessive_speed": "red",
+            "blocked": "black"
+          },
+          "active": 1,
+          "kind": 0,
+          "deleted": 0,
+          "name": "T6G-611",
+          "imei": null,
+          "fuel_measurement_id": 1,
+          "fuel_quantity": "0.00",
+          "fuel_price": "10.00",
+          "fuel_per_km": "0.0000",
+          "fuel_per_h": "0.0000",
+          "sim_number": null,
+          "msisdn": null,
+          "device_model": "FMC920",
+          "plate_number": "T6G-611",
+          "vin": "",
+          "registration_number": "",
+          "object_owner": "",
+          "additional_notes": "",
+          "authentication": null,
+          "comment": "",
+          "expiration_date": null,
+          "sim_expiration_date": null,
+          "sim_activation_date": null,
+          "installation_date": "2024-08-03",
+          "days_history": 0,
+          "tail_color": "#0fac84",
+          "tail_length": 10,
+          "engine_hours": "gps",
+          "detect_engine": "gps",
+          "detect_speed": "gps",
+          "detect_distance": null,
+          "min_moving_speed": 6,
+          "min_fuel_fillings": 10,
+          "min_fuel_thefts": 10,
+          "snap_to_road": 0,
+          "gprs_templates_only": 1,
+          "valid_by_avg_speed": 1,
+          "max_speed": null,
+          "parameters": "[\"priority\",\"sat\",\"event\",\"ignition\",\"motion\",\"di1\",\"out1\",\"io113\",\"power\",\"battery\",\"operator\",\"io199\",\"io16\",\"combinedfuel\",\"sequence\",\"distance\",\"totaldistance\",\"valid\",\"enginehours\",\"accuracy\",\"io69\",\"io255\",\"io12\",\"io249\",\"io253\",\"io254\",\"result\",\"io247\",\"io250\",\"adc1\",\"rssi\",\"io200\",\"pdop\",\"hdop\",\"io68\",\"io252\"]",
+          "currents": null,
+          "created_at": "2024-07-26 22:05:34",
+          "updated_at": "2025-07-18 01:18:01",
+          "forward": null,
+          "device_type_id": null,
+          "app_tracker_login": 0,
+          "fuel_detect_sec_after_stop": 60,
+          "mtc": 0,
+          "osinergmin": 0,
+          "mininter": 0,
+          "consatel": 0,
+          "wisetrack": 0,
+          "lbs": null,
+          "users": [
+            {
+              "id": 10,
+              "email": "jhamnerx1x@gmail.com"
+            }
+          ],
+          "pivot": {
+            "user_id": 10,
+            "device_id": 219,
+            "group_id": 251,
+            "active": 1,
+            "current_driver_id": null,
+            "timezone_id": null
+          },
+          "icon": {
+            "id": 127,
+            "user_id": null,
+            "type": "rotating",
+            "order": null,
+            "width": 17,
+            "height": 30,
+            "path": "images/device_icons/6538004d372f97.55287651.png",
+            "by_status": 0
+          },
+          "traccar": {
+            "id": 219,
+            "name": "T6G-611",
+            "uniqueId": "865413052039095",
+            "latestPosition_id": 740020,
+            "lastValidLatitude": -8.09369,
+            "lastValidLongitude": -79.018545,
+            "other": "<info><priority>0</priority><sat>20</sat><event>0</event><ignition>true</ignition><motion>true</motion><di1>1</di1><out1>false</out1><io113>100</io113><power>13.662</power><battery>3.948</battery><operator>71610</operator><io199>240</io199><io16>234976005</io16><combinedfuel>0</combinedfuel><sequence>10</sequence><distance>239.97</distance><totaldistance>46297952.89</totaldistance><valid>true</valid><enginehours>7743548</enginehours><accuracy>0</accuracy></info>",
+            "speed": "38.00",
+            "time": "2025-08-12 00:02:51",
+            "device_time": "2025-08-12 00:02:51",
+            "server_time": "2025-08-12 00:02:54",
+            "ack_time": "2025-07-02 02:27:27",
+            "altitude": 65,
+            "course": 22,
+            "power": null,
+            "address": null,
+            "protocol": "teltonika",
+            "latest_positions": "-8.09369/-79.018545;-8.0957083/-79.019325;-8.0959916/-79.0193866;-8.0963033/-79.0196833;-8.0954983/-79.0193483;-8.094925/-79.0191383;-8.0938949/-79.0187483;-8.0922066/-79.0179466;-8.0910783/-79.017375;-8.0877183/-79.0156466;-8.08724/-79.016615;-8.0870483/-79.0170733;-8.0871649/-79.0175416;-8.0859283/-79.0181216;-8.0846216/-79.0186066",
+            "moved_at": "2025-08-12 00:02:51",
+            "stoped_at": "2025-08-12 00:02:06",
+            "move_begin_at": "2025-08-12 00:02:17",
+            "stop_begin_at": "2025-08-12 00:01:11",
+            "parked_end_at": "2025-08-11 23:59:19",
+            "engine_on_at": "2025-08-12 00:02:51",
+            "engine_off_at": "2025-08-12 00:02:06",
+            "engine_changed_at": "2025-08-12 00:02:17",
+            "updated_at": "2025-08-12 00:02:54",
+            "database_id": null
+          },
+          "lastValidLatitude": -8.09369,
+          "lastValidLongitude": -79.018545,
+          "latest_positions": "-8.09369/-79.018545;-8.0957083/-79.019325;-8.0959916/-79.0193866;-8.0963033/-79.0196833;-8.0954983/-79.0193483;-8.094925/-79.0191383;-8.0938949/-79.0187483;-8.0922066/-79.0179466;-8.0910783/-79.017375;-8.0877183/-79.0156466;-8.08724/-79.016615;-8.0870483/-79.0170733;-8.0871649/-79.0175416;-8.0859283/-79.0181216;-8.0846216/-79.0186066",
+          "icon_type": "rotating",
+          "enable": 1,
+          "group_id": 251,
+          "user_timezone_id": null,
+          "time": "2025-08-12 00:02:51",
+          "course": 22,
+          "speed": 38
+        },
+        "distancia_hoy": 156.7,
+        "odometro_inicio": 234819.3,
+        "odometro_final": 234976
+      }
+    ]
+  }
+]
